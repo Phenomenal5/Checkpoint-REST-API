@@ -1,0 +1,19 @@
+{
+  "name": "REST_API",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --watch --env-file=config/.env server.js"
+  },
+  "keywords": [],
+  "author": "Phenomenal",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "mongoose": "^9.5.0"
+  }
+}
