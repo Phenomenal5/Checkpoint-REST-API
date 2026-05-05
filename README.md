@@ -1,4 +1,4 @@
-```markdown
+
 # CRUD Users REST API
 
 This project is a simple REST API built with Node.js, Express, and Mongoose for performing CRUD (Create, Read, Update, Delete) operations on users in a MongoDB database.
@@ -74,5 +74,3 @@ Feel free to fork and contribute to this project.
 
 ## License
 
-This project is licensed under the MIT License.
-```
